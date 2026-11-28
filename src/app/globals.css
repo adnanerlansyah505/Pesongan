@@ -1,0 +1,257 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.75rem;
+
+  --background: #faf9f4;
+  --foreground: #153f2c;
+
+  --card: #ffffff;
+  --card-foreground: #153f2c;
+
+  --primary: #246b48;
+  --primary-foreground: #ffffff;
+
+  --secondary: #faf9f4;
+  --secondary-foreground: #153f2c;
+
+  --muted: #f0f1e8;
+  --muted-foreground: #5d6d61;
+
+  --accent: #dff3af;
+  --accent-foreground: #153f2c;
+
+  --destructive: #c0392b;
+  --destructive-foreground: #ffffff;
+
+  --success: #246b48;
+  --success-foreground: #ffffff;
+
+  --border: #bac9ba;
+  --input: #c9d4c8;
+  --ring: #246b48;
+
+  --lime: #dff3af;
+  --lime-foreground: #153f2c;
+  --stale: #fce4c2;
+  --inactive: #e6e9e1;
+  --warning: #f6b780;
+  --warning-foreground: #153f2c;
+  --map-bg: #e8eedc;
+  --map-block: #d7e1ca;
+  --map-road: #fcfcf5;
+  --vendor-section: #eaf0e4;
+  --faq-bg: #f0f1e8;
+  --divider: #dbe3d9;
+
+  --map-border: #d6ddcf;
+  --map-pin: #e9c46a;
+  --vendor-screen: #142d22;
+  --vendor-surface: #1f4531;
+  --vendor-surface-raised: #1d3c2c;
+  --on-dark: #ffffff;
+  --on-dark-muted: #bccbbe;
+
+  --auth-panel: #000000;
+}
+
+.dark {
+  --background: #142d22;
+  --foreground: #f8faf4;
+
+  --card: #142d22;
+  --card-foreground: #f8faf4;
+
+  --primary: #246b48;
+  --primary-foreground: #ffffff;
+
+  --secondary: #1a3a28;
+  --secondary-foreground: #f8faf4;
+
+  --muted: #1a3a28;
+  --muted-foreground: #bccbbe;
+
+  --accent: #dff3af;
+  --accent-foreground: #153f2c;
+
+  --destructive: #e57373;
+  --destructive-foreground: #142d22;
+
+  --success: #dff3af;
+  --success-foreground: #153f2c;
+
+  --border: #bccbbe;
+  --input: #4a6b5c;
+  --ring: #246b48;
+
+  --lime: #dff3af;
+  --lime-foreground: #153f2c;
+  --stale: #fce4c2;
+  --inactive: #e6e9e1;
+  --warning: #f6b780;
+  --warning-foreground: #153f2c;
+  --map-bg: #1a3a28;
+  --map-block: #244a35;
+  --map-road: #142d22;
+  --vendor-section: #1a3a28;
+  --faq-bg: #142d22;
+  --divider: #2d4f3c;
+
+  --map-border: #2d4f3c;
+  --map-pin: #f6b780;
+  --vendor-screen: #142d22;
+  --vendor-surface: #244a35;
+  --vendor-surface-raised: #1a3a28;
+  --on-dark: #ffffff;
+  --on-dark-muted: #bccbbe;
+
+  --auth-panel: #000000;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-lime: var(--lime);
+  --color-lime-foreground: var(--lime-foreground);
+  --color-stale: var(--stale);
+  --color-inactive: var(--inactive);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-map-bg: var(--map-bg);
+  --color-map-block: var(--map-block);
+  --color-map-road: var(--map-road);
+  --color-vendor-section: var(--vendor-section);
+  --color-faq-bg: var(--faq-bg);
+  --color-divider: var(--divider);
+  --color-map-border: var(--map-border);
+  --color-map-pin: var(--map-pin);
+  --color-vendor-screen: var(--vendor-screen);
+  --color-vendor-surface: var(--vendor-surface);
+  --color-vendor-surface-raised: var(--vendor-surface-raised);
+  --color-on-dark: var(--on-dark);
+  --color-on-dark-muted: var(--on-dark-muted);
+  --color-auth-panel: var(--auth-panel);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --font-inter:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+
+  --font-sans: var(--font-inter);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Marker used by the vendor area picker — colours stay on tokens. */
+.area-map-pin {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 3px solid var(--background);
+  border-radius: 9999px;
+  background-color: var(--map-pin);
+  box-shadow: 0 1px 4px var(--border);
+  cursor: grab;
+}
+
+.area-map-pin:active {
+  cursor: grabbing;
+}
+
+/* Numbered markers on the illustrated vendor search map. */
+.vendor-map-pin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 3px solid var(--background);
+  border-radius: 9999px;
+  background-color: var(--map-pin);
+  color: var(--foreground);
+  font-size: 0.75rem;
+  font-weight: 700;
+  box-shadow: 0 2px 6px var(--border);
+  transition:
+    transform 150ms ease,
+    background-color 150ms ease;
+}
+
+.vendor-map-pin:hover,
+.vendor-map-pin[data-active='true'] {
+  transform: scale(1.08);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.vendor-map-user {
+  display: inline-flex;
+  align-items: center;
+  border: 3px solid var(--background);
+  border-radius: 9999px;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  box-shadow: 0 2px 8px var(--border);
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
